@@ -1,0 +1,3292 @@
+{
+ "student": "HammieG",
+ "schema": [
+  "student",
+  "name",
+  "spec",
+  "question",
+  "folds",
+  "seed",
+  "epochs",
+  "profile",
+  "protocol",
+  "digest",
+  "n_params",
+  "ground_nll_nats_per_hemicycle_year",
+  "ground_ks",
+  "gain",
+  "paired_se",
+  "floor",
+  "verdict",
+  "per_wing",
+  "mark_gain_nats_per_event",
+  "mark_settings",
+  "held_out_inputs"
+ ],
+ "rows": [
+  {
+   "student": "HammieG",
+   "name": "reference",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Week 6's neural arm \u2014 the row everything else is nested inside",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "54837f0f84660335c23f96720f556b54030a177535e9db94fdd92fbcd7342389",
+   "n_params": 5770,
+   "ground_nll_nats_per_hemicycle_year": -36.00315783831127,
+   "ground_ks": 0.045905060889283165,
+   "gain": -0.0,
+   "paired_se": 0.0,
+   "floor": 1.0019,
+   "verdict": "tie",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.672869909302525,
+     "predicted (area record)": 760.8691296758358,
+     "ks (area record)": 0.05499508007116316,
+     "ks_p (area record)": 0.04723157362285535
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -5.898845186508369,
+     "predicted (area record)": 557.2029812258747,
+     "ks (area record)": 0.09342282222279319,
+     "ks_p (area record)": 2.596447961249236e-05
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -80.49082307695376,
+     "predicted (area record)": 1757.6322906188245,
+     "ks (area record)": 0.042466272374981684,
+     "ks_p (area record)": 0.006273392585292793
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.56377138051863,
+     "predicted (area record)": 1102.3603739102243,
+     "ks (area record)": 0.046280260765896364,
+     "ks_p (area record)": 0.01590510661145856
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.43283773436849,
+     "predicted (area record)": 1014.3499641826448,
+     "ks (area record)": 0.02159602652571191,
+     "ks_p (area record)": 0.7175528309023617
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.95979974221583,
+     "predicted (area record)": 1066.52331500911,
+     "ks (area record)": 0.016669903375152645,
+     "ks_p (area record)": 0.9275584971983724
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "base-parametric",
+   "spec": {
+    "base": "parametric",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does the parametric base predict better than the neural reference?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": null,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "df0c5d88ed28ad1f27c475fa721296b5807ef7f5c1a1ba33158f030059c6b9fc",
+   "n_params": 37,
+   "ground_nll_nats_per_hemicycle_year": -38.580805239096996,
+   "ground_ks": 0.03439484458549776,
+   "gain": 2.57764740078573,
+   "paired_se": 0.3936362849741087,
+   "floor": 1.0019,
+   "verdict": "better",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 16300.929928724388,
+     "nll/yr (area record)": -11.917439296721952,
+     "predicted (area record)": 670.2744589923982,
+     "ks (area record)": 0.03261936577542168,
+     "ks_p (area record)": 0.5211379686661581
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 13996.49592670531,
+     "nll/yr (area record)": -7.472890472723016,
+     "predicted (area record)": 614.103993131301,
+     "ks (area record)": 0.06901405562016893,
+     "ks_p (area record)": 0.004279868087966522
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 26370.953958270653,
+     "nll/yr (area record)": -84.42209420536263,
+     "predicted (area record)": 1473.7757328500174,
+     "ks (area record)": 0.034559727550167674,
+     "ks_p (area record)": 0.043783457078741095
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 23883.89444728351,
+     "nll/yr (area record)": -53.61696619561885,
+     "predicted (area record)": 1166.9679184732754,
+     "ks (area record)": 0.025478240379305017,
+     "ks_p (area record)": 0.45327948906543014
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 20551.39926366419,
+     "nll/yr (area record)": -36.154066237223574,
+     "predicted (area record)": 1009.3517960648664,
+     "ks (area record)": 0.020197343098753096,
+     "ks_p (area record)": 0.7897917464664393
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 20631.49317650514,
+     "nll/yr (area record)": -37.901375026931966,
+     "predicted (area record)": 1026.3232089430676,
+     "ks (area record)": 0.024500335089170155,
+     "ks_p (area record)": 0.5457942192834163
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "pool-saturating",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "saturating",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does discounting crowded parents improve prediction?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "d526c884876bb167b2ba4ff334b222aedd76f0b3cda56bffbd07f50a34f11457",
+   "n_params": 5770,
+   "ground_nll_nats_per_hemicycle_year": -36.01247371514347,
+   "ground_ks": 0.047323361786009904,
+   "gain": 0.009315876832202955,
+   "paired_se": 0.04395355633951434,
+   "floor": 1.0019,
+   "verdict": "tie",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.504082635453535,
+     "predicted (area record)": 762.9201975232309,
+     "ks (area record)": 0.0552494671859296,
+     "ks_p (area record)": 0.04562596191124979
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -5.942223919742851,
+     "predicted (area record)": 557.7058692036127,
+     "ks (area record)": 0.09692918685632484,
+     "ks_p (area record)": 1.0988818550110111e-05
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -80.5567629947729,
+     "predicted (area record)": 1741.6625436388888,
+     "ks (area record)": 0.039562175781635234,
+     "ks_p (area record)": 0.013413384435805354
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.5178791909835,
+     "predicted (area record)": 1099.674344256458,
+     "ks (area record)": 0.05128463314158038,
+     "ks_p (area record)": 0.005299923387506767
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.57923575692447,
+     "predicted (area record)": 1013.6966850365989,
+     "ks (area record)": 0.024832827992403383,
+     "ks_p (area record)": 0.5444715123596741
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.97465779298357,
+     "predicted (area record)": 1062.3258239108657,
+     "ks (area record)": 0.01608187975818598,
+     "ks_p (area record)": 0.9447307751296306
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "optimizer-adam_half_lr",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam_half_lr",
+    "clock": "per_fold"
+   },
+   "question": "Does halving the learning rate improve held-out prediction at the same epoch budget?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "8c1ef4cb555ed93685ff12d77cd88d9b194e2b881fda580c327e30cdd3e89167",
+   "n_params": 5770,
+   "ground_nll_nats_per_hemicycle_year": -35.881283097848296,
+   "ground_ks": 0.04527324822581518,
+   "gain": -0.12187474046297068,
+   "paired_se": 0.07810135877478372,
+   "floor": 1.0019,
+   "verdict": "tie",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.720259168297659,
+     "predicted (area record)": 742.3458607402468,
+     "ks (area record)": 0.05020319416283037,
+     "ks_p (area record)": 0.08794896771410698
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -5.65805447178491,
+     "predicted (area record)": 537.0694972820104,
+     "ks (area record)": 0.102369733588488,
+     "ks_p (area record)": 2.7172715103872254e-06
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -80.23343439081373,
+     "predicted (area record)": 1568.9902268079159,
+     "ks (area record)": 0.031048973950085268,
+     "ks_p (area record)": 0.09130743029254396
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.19758021253593,
+     "predicted (area record)": 1131.6858533779177,
+     "ks (area record)": 0.040248185664273683,
+     "ks_p (area record)": 0.05150104676969225
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.53843176062417,
+     "predicted (area record)": 1009.2076560390733,
+     "ks (area record)": 0.02223640249534975,
+     "ks_p (area record)": 0.6832927235270188
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.93993858303338,
+     "predicted (area record)": 1027.8729165881705,
+     "ks (area record)": 0.025532999493864006,
+     "ks_p (area record)": 0.4923520375422892
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "base-hybrid",
+   "spec": {
+    "base": "hybrid",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does a correction to the champion predict better than a free neural field?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "948565102ecbfba52c8da410e983943d97334699fb03419bc86d2016e1b810c9",
+   "n_params": 5770,
+   "ground_nll_nats_per_hemicycle_year": -35.86066218256825,
+   "ground_ks": 0.04798185220020299,
+   "gain": -0.14249565574302148,
+   "paired_se": 0.14333096282736782,
+   "floor": 1.0019,
+   "verdict": "tie",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.544014548014855,
+     "predicted (area record)": 731.7676476471097,
+     "ks (area record)": 0.0454934670891024,
+     "ks_p (area record)": 0.15331106623405
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -5.9797195890904105,
+     "predicted (area record)": 586.7330323872246,
+     "ks (area record)": 0.09111676860989337,
+     "ks_p (area record)": 4.4919774039165216e-05
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -79.73309405244873,
+     "predicted (area record)": 1457.9876434609885,
+     "ks (area record)": 0.045447396740179724,
+     "ks_p (area record)": 0.0027191137411465495
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.26458161851854,
+     "predicted (area record)": 1232.795190468454,
+     "ks (area record)": 0.039727120991722376,
+     "ks_p (area record)": 0.056566771624818823
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.6580488361267,
+     "predicted (area record)": 1004.8655001210853,
+     "ks (area record)": 0.02362066675161012,
+     "ks_p (area record)": 0.6086819254752763
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.98451445121023,
+     "predicted (area record)": 988.76014419975,
+     "ks (area record)": 0.04248569301870997,
+     "ks_p (area record)": 0.04387150320173416
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "hist-off",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "off",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does excluding history hurt the neural reference?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "891db7cd151f50750007f7db9d361a583b45e47dc7d8bc537370b10d18f7ecb1",
+   "n_params": 5762,
+   "ground_nll_nats_per_hemicycle_year": -35.75353169292949,
+   "ground_ks": 0.052315107134419066,
+   "gain": -0.24962614538177755,
+   "paired_se": 0.10557974829600658,
+   "floor": 1.0019,
+   "verdict": "tie",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.140069793738522,
+     "predicted (area record)": 770.5788752913174,
+     "ks (area record)": 0.05649827870339874,
+     "ks_p (area record)": 0.03841240619534514
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -5.8662183463330315,
+     "predicted (area record)": 561.2374903745335,
+     "ks (area record)": 0.10612331827491694,
+     "ks_p (area record)": 9.908887475909347e-07
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -79.87963599713292,
+     "predicted (area record)": 1761.6144236112198,
+     "ks (area record)": 0.04401909553215011,
+     "ks_p (area record)": 0.004087451706779585
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.47842871933909,
+     "predicted (area record)": 1092.5118728933166,
+     "ks (area record)": 0.05879915720213674,
+     "ks_p (area record)": 0.0008235581692188228
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.40072057222373,
+     "predicted (area record)": 1012.9255009758303,
+     "ks (area record)": 0.03259199688605996,
+     "ks_p (area record)": 0.22191606933950914
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.75611672880964,
+     "predicted (area record)": 1075.2918781525445,
+     "ks (area record)": 0.01585879620785191,
+     "ks_p (area record)": 0.9505487587548676
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "mech-concat",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "concat",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does concatenation predict better than layer modulation?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "183878f536bf9f5ab0587caa9a405fecd5b845901805157bf74c3b80cbe29fa1",
+   "n_params": 5002,
+   "ground_nll_nats_per_hemicycle_year": -35.60468409732759,
+   "ground_ks": 0.0575874803918748,
+   "gain": -0.39847374098367466,
+   "paired_se": 0.4276780004744278,
+   "floor": 1.0019,
+   "verdict": "tie",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -9.119348610463636,
+     "predicted (area record)": 737.7532344389227,
+     "ks (area record)": 0.04836314292135879,
+     "ks_p (area record)": 0.10999352303791976
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -3.419501290511797,
+     "predicted (area record)": 445.55114711629744,
+     "ks (area record)": 0.16807219274785157,
+     "ks_p (area record)": 2.846247043730878e-16
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -80.31478712646833,
+     "predicted (area record)": 1524.433350971666,
+     "ks (area record)": 0.03178374657251873,
+     "ks_p (area record)": 0.0788004184634492
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.37233157064734,
+     "predicted (area record)": 1216.9865634783878,
+     "ks (area record)": 0.03636674558735009,
+     "ks_p (area record)": 0.10059528716496602
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.55109853799224,
+     "predicted (area record)": 1006.0557884796849,
+     "ks (area record)": 0.025250705689165875,
+     "ks_p (area record)": 0.5228670182417134
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.85103744788221,
+     "predicted (area record)": 1001.1317847785164,
+     "ks (area record)": 0.03568834883300376,
+     "ks_p (area record)": 0.13454889703697792
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "capacity-w48d4",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d4",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does adding one hidden layer improve held-out prediction?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "2daf97c58e6a799df7d545b856f74c421c359e5ec3217fc40855b961bc7a0c77",
+   "n_params": 8410,
+   "ground_nll_nats_per_hemicycle_year": -34.89611883498399,
+   "ground_ks": 0.068062587172736,
+   "gain": -1.107039003327279,
+   "paired_se": 0.9327131588146971,
+   "floor": 1.0019,
+   "verdict": "worse",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.59715439507969,
+     "predicted (area record)": 783.9456493377619,
+     "ks (area record)": 0.059300107772713884,
+     "ks_p (area record)": 0.0257462746446383
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -6.528213061864188,
+     "predicted (area record)": 584.1574733231898,
+     "ks (area record)": 0.08141453765396484,
+     "ks_p (area record)": 0.00038777841739919455
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -74.83316411143772,
+     "predicted (area record)": 1065.3005653829146,
+     "ks (area record)": 0.15248378231513215,
+     "ks_p (area record)": 9.588163745303299e-33
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -49.641917456289605,
+     "predicted (area record)": 1049.5956412142746,
+     "ks (area record)": 0.0659441583385148,
+     "ks_p (area record)": 0.00011077482277124535
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.14823804409402,
+     "predicted (area record)": 1101.8905044517928,
+     "ks (area record)": 0.03312152993995465,
+     "ks_p (area record)": 0.2066293187203614
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.6280259411387,
+     "predicted (area record)": 1060.32727034037,
+     "ks (area record)": 0.01611140701613567,
+     "ks_p (area record)": 0.9439318387072559
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "cond-amp_hemi_prev",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi_prev",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does the earlier same-hemisphere amplitude improve prediction?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "2dc2fe7a2e33d96609132670481058e197e4f41accc8ae34b42df32a5f2954e7",
+   "n_params": 6058,
+   "ground_nll_nats_per_hemicycle_year": -34.26735052306254,
+   "ground_ks": 0.08529378549469809,
+   "gain": -1.7358073152487348,
+   "paired_se": 1.0657631770463838,
+   "floor": 1.0657631770463838,
+   "verdict": "worse",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -9.093310452518777,
+     "predicted (area record)": 757.260566258118,
+     "ks (area record)": 0.052539092998374004,
+     "ks_p (area record)": 0.06541631232460543
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -4.605980274395559,
+     "predicted (area record)": 555.3535367640112,
+     "ks (area record)": 0.11289046639665695,
+     "ks_p (area record)": 1.4655529720919665e-07
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -77.01401497298947,
+     "predicted (area record)": 1285.654508758683,
+     "ks (area record)": 0.09447447544678378,
+     "ks_p (area record)": 8.399412817122117e-13
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.47743839316203,
+     "predicted (area record)": 1243.7689233152164,
+     "ks (area record)": 0.04525570158659231,
+     "ks_p (area record)": 0.01964342439285018
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -28.254633519137847,
+     "predicted (area record)": 1531.4960138540096,
+     "ks (area record)": 0.14893680350276628,
+     "ks_p (area record)": 2.715951545829604e-20
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -36.15872552617151,
+     "predicted (area record)": 955.8426843021352,
+     "ks (area record)": 0.05766617303701527,
+     "ks_p (area record)": 0.0017778756735785262
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "encode-fourier_lat",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "fourier_lat",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Do latitude Fourier features improve prediction?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "22ae94ec157d065d8e980d0b7e3b1f642ab56748f919f6a2a0b4ab56e5448409",
+   "n_params": 6154,
+   "ground_nll_nats_per_hemicycle_year": -32.51428341467974,
+   "ground_ks": 0.07939199997304996,
+   "gain": -3.4888744236315303,
+   "paired_se": 3.1976030817864722,
+   "floor": 3.1976030817864722,
+   "verdict": "worse",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.687774514072744,
+     "predicted (area record)": 756.5184646105236,
+     "ks (area record)": 0.0524838929685808,
+     "ks_p (area record)": 0.06588569797498534
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -5.35713788659865,
+     "predicted (area record)": 509.00680355420633,
+     "ks (area record)": 0.1198051724742294,
+     "ks_p (area record)": 1.8382049319060607e-08
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -61.02372312712265,
+     "predicted (area record)": 930.5406039341402,
+     "ks (area record)": 0.22025268964479872,
+     "ks_p (area record)": 3.217805157536212e-68
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -50.18884926938852,
+     "predicted (area record)": 1203.8522639669632,
+     "ks (area record)": 0.027008378630842267,
+     "ks_p (area record)": 0.38012721540442695
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -33.82510375900602,
+     "predicted (area record)": 1042.5303801029029,
+     "ks (area record)": 0.017264132163854473,
+     "ks_p (area record)": 0.9150361251517931
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -36.00311193188984,
+     "predicted (area record)": 990.2630200023319,
+     "ks (area record)": 0.03953773395599414,
+     "ks_p (area record)": 0.07305786812242232
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "capacity-w96d3",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w96d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does doubling width improve held-out prediction?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "9006839955c9f363bc322ec104da01ebc2ad614b75bafb3ea88096f5bb7b6803",
+   "n_params": 20746,
+   "ground_nll_nats_per_hemicycle_year": -32.03241115920144,
+   "ground_ks": 0.11043824437454919,
+   "gain": -3.970746679109826,
+   "paired_se": 2.5961643581551996,
+   "floor": 2.5961643581551996,
+   "verdict": "worse",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -8.735482562214557,
+     "predicted (area record)": 788.1062416275347,
+     "ks (area record)": 0.06253152910451287,
+     "ks_p (area record)": 0.0158448245360655
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": -4.145165384120747,
+     "predicted (area record)": 427.16301177763296,
+     "ks (area record)": 0.17578716162480135,
+     "ks_p (area record)": 9.07677519164968e-18
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -64.38338626107853,
+     "predicted (area record)": 781.5576861297957,
+     "ks (area record)": 0.2605120529732582,
+     "ks_p (area record)": 1.1036571253465637e-95
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -44.710642300512156,
+     "predicted (area record)": 957.6790388121642,
+     "ks (area record)": 0.12098854898540834,
+     "ks_p (area record)": 9.308700027727042e-15
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -34.33734976645888,
+     "predicted (area record)": 1000.077966163445,
+     "ks (area record)": 0.025612992029716786,
+     "ks_p (area record)": 0.5044202381495224
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.882440680823784,
+     "predicted (area record)": 1054.5913368532324,
+     "ks (area record)": 0.017197181529597594,
+     "ks_p (area record)": 0.9099487152545566
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  },
+  {
+   "student": "HammieG",
+   "name": "cond-none",
+   "spec": {
+    "base": "neural",
+    "cond": "none",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "question": "Does removing the conditioning inputs hurt held-out prediction?",
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 315,
+   "profile": "full",
+   "protocol": {
+    "recipe": {
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "da3a00d86274"
+   },
+   "digest": "f32ed12f1a494d81fe360e1bb465049dc22b4fe0ccd7bc864a8e7186d2cb55be",
+   "n_params": 5482,
+   "ground_nll_nats_per_hemicycle_year": -28.14138718723179,
+   "ground_ks": 0.11476874898276157,
+   "gain": -7.861770651079483,
+   "paired_se": 3.8941552266058914,
+   "floor": 3.8941552266058914,
+   "verdict": "worse",
+   "per_wing": [
+    {
+     "cycle": 14,
+     "hemicycle": "14N",
+     "n": 613,
+     "outside": 0,
+     "delta": 0.04984506091346715,
+     "a (area record)": 0.11546321095890412,
+     "nll/yr (area record)": -0.6595162944091195,
+     "predicted (area record)": 929.564988474094,
+     "ks (area record)": 0.0806062461622834,
+     "ks_p (area record)": 0.0006522347607299988
+    },
+    {
+     "cycle": 14,
+     "hemicycle": "14S",
+     "n": 640,
+     "outside": 0,
+     "delta": 0.05291545463066733,
+     "a (area record)": 0.08595698082191781,
+     "nll/yr (area record)": 0.6357658668597699,
+     "predicted (area record)": 931.6036689995536,
+     "ks (area record)": 0.10996244741347194,
+     "ks_p (area record)": 3.4000551092979437e-07
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19N",
+     "n": 1590,
+     "outside": 0,
+     "delta": -0.21204764021896955,
+     "a (area record)": 0.315169904109589,
+     "nll/yr (area record)": -54.15046096041117,
+     "predicted (area record)": 919.020453838949,
+     "ks (area record)": 0.23849470599567024,
+     "ks_p (area record)": 4.6098498986247266e-80
+    },
+    {
+     "cycle": 19,
+     "hemicycle": "19S",
+     "n": 1121,
+     "outside": 0,
+     "delta": 0.26736546521023435,
+     "a (area record)": 0.2576402301369863,
+     "nll/yr (area record)": -45.65887297884347,
+     "predicted (area record)": 885.5450494476501,
+     "ks (area record)": 0.13360915927012518,
+     "ks_p (area record)": 6.520629694759889e-18
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21N",
+     "n": 1024,
+     "outside": 0,
+     "delta": 0.024712729954143312,
+     "a (area record)": 0.18891246301369863,
+     "nll/yr (area record)": -33.88849614816191,
+     "predicted (area record)": 909.1690740517532,
+     "ks (area record)": 0.05433081031159204,
+     "ks_p (area record)": 0.004556853204031792
+    },
+    {
+     "cycle": 21,
+     "hemicycle": "21S",
+     "n": 1050,
+     "outside": 0,
+     "delta": 0.26820733951524794,
+     "a (area record)": 0.1903515753424658,
+     "nll/yr (area record)": -35.126742608424806,
+     "predicted (area record)": 911.3479935429,
+     "ks (area record)": 0.07160912474342662,
+     "ks_p (area record)": 3.973794235227364e-05
+    }
+   ],
+   "mark_gain_nats_per_event": 0.0342512298088987,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "circular_nodes": 720,
+    "width_floor_deg": 1.0,
+    "reporting_frame": "Carrington",
+    "aperture": {
+     "14": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "19": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "21N",
+       "21S",
+       "23N",
+       "23S"
+      ]
+     },
+     "21": {
+      "kappa": 512.0,
+      "train": [
+       "12N",
+       "12S",
+       "13N",
+       "13S",
+       "14N",
+       "14S",
+       "15N",
+       "15S",
+       "17N",
+       "17S",
+       "18N",
+       "18S",
+       "19N",
+       "19S",
+       "23N",
+       "23S"
+      ]
+     }
+    },
+    "fitted_weights": {
+     "14": 0.2005803741327652,
+     "19": 0.20404434280611086,
+     "21": 0.21300426604653216
+    }
+   },
+   "held_out_inputs": {
+    "clock": "own events, training-fold shared drift timescale",
+    "amplitude": "own area record",
+    "hemisphere": "own",
+    "previous_amplitude": "earlier same-hemisphere development cycle",
+    "history": "own strictly-past events",
+    "shape_parameters": "none"
+   }
+  }
+ ]
+}
